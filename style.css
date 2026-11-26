@@ -22,3 +22,50 @@
 .logo1{
     display: none;
 }
+
+.surat{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    padding-top: 100px;
+    gap: 100px;
+    padding-bottom: 200px;
+}
+.saude{
+    max-width: 1200px;
+    margin: auto;
+    width: 40%;
+
+}
+.saude1{
+    margin: auto;
+    max-width: 1200px;
+    font-size: 46px;
+    font-weight: 700;
+}
+.um{
+    max-width: 1200px;
+    margin: auto;
+    font-size: 18px;
+    font-weight: 400;
+    color: #767676;
+    line-height: 1.5;
+    padding-top: 20px;
+    padding-bottom: 30px;
+}
+.agender{
+    max-width: 1200px;
+    margin: auto;
+    width: 220px;
+    height: 50px;
+    border-radius: 5px;
+    background-color: #69B99D;
+    color: white;
+    font-size: 18px;
+    border: none;
+}
+.agender:hover{
+    background-color: aqua;
+    color: #767676;
+    cursor: pointer;
+}
