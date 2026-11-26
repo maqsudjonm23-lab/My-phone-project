@@ -84,7 +84,7 @@
     margin: auto;
     width: 750px;
     height: 430px;
-    
+    padding-bottom: 100px;
 }
 .nos{
     max-width: 1200px;
@@ -120,3 +120,141 @@
     padding-bottom: 20px;
     color: #767676;
 }
+
+.servicos{
+    max-width: 1200px;
+    margin: auto;
+    font-size: 46px;
+    font-weight: 700;
+    padding-bottom: 10px;
+    text-align: center;
+
+}
+.com{
+    max-width: 1200px;
+    margin: auto;
+    font-size: 18px;
+    font-weight: 400;
+    color: #767676;
+    text-align: center;
+    line-height: 1.5;
+}
+.green{
+    color: #69B99D;
+}
+
+.yacheyka{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.y1{
+    max-width: 1200px;
+    margin: auto;
+    align-items: center;
+    text-align: center;
+    width: 350px;
+    border: 2px solid gainsboro;
+    height: 350px;
+    padding-top: 50px;
+    border-bottom: 2px solid #69B99D;
+}
+.terapia{
+    max-width: 1200px;
+    margin: auto;
+    font-size: 26px;
+    font-weight: 700;
+    text-align: center;
+     line-height: 1.5;
+     padding-top: 20px;
+}
+
+.terapiap{
+     max-width: 1200px;
+     margin: auto;
+     align-items: center;
+     text-align: center;
+     font-size: 18px;
+     font-weight: 400;
+     color: #767676; 
+     line-height: 1.5;
+     padding-top: 20px;
+     padding-left: 50px;
+    padding-right: 50px;
+    }
+    .y2{
+    max-width: 1200px;
+    margin: auto;
+    align-items: center;
+    text-align: center;
+    width: 350px;
+    border: 2px solid gainsboro;
+    height: 350px;
+    padding-top: 50px;
+    border-bottom: 2px solid #69B99D;
+}
+
+    .terapia1{
+    max-width: 1200px;
+    margin: auto;
+    font-size: 26px;
+    font-weight: 700;
+    text-align: center;
+     line-height: 1.5;
+     padding-top: 20px;
+}
+
+.terapiap1{
+     max-width: 1200px;
+     margin: auto;
+     align-items: center;
+     text-align: center;
+     font-size: 18px;
+     font-weight: 400;
+     color: #767676;
+      line-height: 1.5;
+     padding-top: 20px;
+     padding-left: 50px;
+    padding-right: 50px;
+
+    }
+
+    .y3{
+    max-width: 1200px;
+    margin: auto;
+    align-items: center;
+    text-align: center;
+    width: 350px;
+    border: 2px solid gainsboro;
+    height: 350px;
+    padding-top: 50px;
+    border-bottom: 2px solid #69B99D;
+}
+    .terapia2{
+    max-width: 1200px;
+    margin: auto;
+    font-size: 26px;
+    font-weight: 700;
+    text-align: center;
+     line-height: 1.5;
+     padding-top: 20px;
+}
+
+.terapiap2{
+     max-width: 1200px;
+     margin: auto;
+     align-items: center;
+     text-align: center;
+     font-size: 18px;
+     font-weight: 400;
+     color: #767676;
+     line-height: 1.5;
+     padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+
+    }
