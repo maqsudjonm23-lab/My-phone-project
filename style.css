@@ -356,3 +356,62 @@
     padding: 50px;
     padding-bottom: 100px;
 }
+
+.contato{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 50px;
+
+}
+.genteh{
+    max-width: 1200px;
+    margin: auto;
+    font-size: 40px;
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+.gentep{
+    max-width: 1200px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 400;
+    padding-bottom: 20px;
+    color: #767676;
+}
+.watsap{
+    max-width: 1200px;
+    margin: auto;
+    width: 230px;
+    height: 50px;
+    border-radius: 5px;
+    background-color: #69B99D;
+    font-size: 18px;
+    color: #474747;
+}
+.watsap:hover{
+    background-color: aqua;
+    color: rgb(69, 67, 67);
+    cursor: pointer;
+}
+
+.number{
+    max-width: 1200px;
+    margin: auto;
+    align-items: center;
+    gap: 10px;
+}
+.m1{
+    padding: 10px;
+    align-items: center;
+}
+.r1{
+    max-width: 1200px;
+    margin: auto;
+    font-size: 18px;
+    font-weight: 400;
+    padding: 20px;
+    padding-right: 200px;
+}
