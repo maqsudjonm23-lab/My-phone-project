@@ -14,25 +14,7 @@
     font-weight: 400;
     
 }
-@media(max-width: 550px){
-    .text1{
-        display: none;
-    }
-    .text2{
-        display: none;
-    }
-    .text3{
-        display: none;
-    }
-    .text4{
-        display: none;
-    }
-    .text5{
-        display: none;
-    }
 
-    
-}
 .text1{
     border-bottom: 2px solid #69B99D;
     font-size: 18px;
@@ -41,16 +23,7 @@
 .logo1{
     display: none;
 }
-@media(max-width: 550px){
-    .logo1{
-     display: block;
-    }
-    .saude1{
-        text-align: start;
-        width: 97%;
-    }
 
-}
 .surat{
     max-width: 1200px;
     margin: auto;
@@ -60,15 +33,7 @@
     padding-bottom: 100px;
     border-bottom: 2px solid #69B99D;
 }
-@media(max-width: 550px){
-    .surat{
-        flex-direction: column-reverse;
-    }
-    .saude1{
-      text-align: start;
-    }
-    
-}
+
 .saude{
     max-width: 1200px;
     margin: auto;
@@ -116,15 +81,7 @@
     padding-bottom: 50px;
     padding-top: 50px;
 }
-@media(max-width: 550px){
-.surat2{
-    flex-direction: column;
-}
-.surati2{
-    max-width: 550px;
-    width: 97%;
-}
-}
+
 .surati2{
     max-width: 1200px;
     margin: auto;
@@ -196,12 +153,7 @@
     padding-top: 100px;
     padding-bottom: 100px;
 }
-@media(max-width: 550px){
-.yacheyka{
-        flex-direction: column-reverse;
-        gap: 30px;
-}
-}
+
 .y1{
     max-width: 1200px;
     margin: auto;
@@ -331,22 +283,7 @@
     width: 40%;
     height: auto;
 }
-@media(max-width: 550px){
-    .duto{
-   flex-direction: column;
-    }
-    .yakum{
-        width: 97%;
-    }
-    .servicos{
-     text-align: start;
-    
-    }
-    .com{
-        text-align: start;
-    }
-    
-}
+
 .eu{
     text-align: center;
     max-width: 1200px;
@@ -379,12 +316,7 @@
     width: 40%;
     height: auto;
 }
-@media(max-width: 550px){
-    .duyum{
-        width: 97%;
-    }
-    
-}
+
 .eue{
     text-align: center;
     max-width: 1200px;
@@ -420,11 +352,7 @@
     padding: 40px;
     text-align: center;
 }
-@media(max-width: 550px){
-    .depoimentos{
-        text-align: start;
-    }
-}
+
 .png{
     display: flex;
     max-width: 1200px;
@@ -442,13 +370,8 @@
     padding-bottom: 100px;
 
 }
-@media(max-width: 550px){
-    .contato{
-        flex-direction: column;
-        align-items: center;
-    }
-    
-}
+
+
 .genteh{
     max-width: 1200px;
     margin: auto;
@@ -513,24 +436,219 @@
     width: 100%;
     height: 200px;
 }
-@media(max-width: 550px){
-    .oxir{
-        flex-direction: column;
-        align-items: flex-start;
-    }
-    .fon{
-        width: 100%;
-        height: 300px;
-    }
-    .oxirrost{
-        padding-top: 40px;
-        text-align: start;
-    }
+
     
-}
+
 .beauty{
     align-items: center;
 }
-@media(max-width: 550px){
 
+
+
+
+
+
+@media (max-width: 550px){
+
+    *{
+        box-sizing: border-box;
+    }
+
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+
+    
+
+    .header{
+        padding: 15px;
+    }
+
+    .text1,
+    .text2,
+    .text3,
+    .text4,
+    .text5{
+        display: none;
+    }
+
+    .logo1{
+        display: block;
+    }
+
+    
+
+    .surat{
+        flex-direction: column-reverse;
+        gap: 30px;
+        padding: 20px 15px;
+    }
+
+    .saude{
+        width: 100%;
+        text-align: center;
+    }
+
+    .saude1{
+        font-size: 35px;
+        line-height: 1.3;
+        text-align: center;
+    }
+
+    .um{
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .agender{
+        display: block;
+        margin: auto;
+    }
+
+    .surati1{
+        width: 100%;
+    }
+
+    
+
+    .surat2{
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .surati2{
+        width: 100%;
+        padding-bottom: 20px;
+    }
+
+    .sobre{
+        width: 100%;
+    }
+
+    .nos{
+        font-size: 34px;
+    }
+
+    .lorem1,
+    .lorem2,
+    .lorem3{
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    
+
+    .servicos{
+        text-align: center;
+        font-size: 34px;
+    }
+
+    .com{
+        padding: 0 15px;
+        text-align: center;
+        font-size: 15px;
+    }
+
+    .yacheyka{
+        flex-direction: column;
+        gap: 25px;
+        padding: 40px 0;
+    }
+
+    .y1,
+    .y2,
+    .y3{
+        width: 95%;
+        height: auto;
+        padding-bottom: 30px;
+    }
+
+    .terapiap,
+    .terapiap1,
+    .terapiap2{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    
+
+    .depoimentos{
+        font-size: 34px;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .duto{
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .yakum,
+    .duyum{
+        width: 100%;
+    }
+
+    .eu,
+    .eue{
+        text-align: left;
+        font-size: 15px;
+        padding: 20px;
+    }
+
+    .eu1,
+    .eue1{
+        padding-left: 20px;
+    }
+
+   
+
+    
+
+    .contato{
+        flex-direction: column;
+        gap: 40px;
+        padding: 15px;
+    }
+
+    .chap,
+    .rost{
+        width: 100%;
+    }
+
+    .genteh{
+        font-size: 34px;
+    }
+
+    .gentep{
+        font-size: 15px;
+    }
+
+    .watsap{
+        width: 100%;
+    }
+
+    .r1{
+        padding: 10px 0;
+        font-size: 16px;
+    }
+
+    
+
+    .fon{
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    .oxir{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .oxirrost{
+        padding-top: 10px;
+    }
 }
